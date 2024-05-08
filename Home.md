@@ -37,19 +37,19 @@ BRANCH: UPI-11004_mandate_financial_sbmd_changes
 ![UPI-11004_mandate_financial_sbmd_changes](https://github.com/asrakavi/File/assets/109721093/69574525-2e0c-46af-96f6-c89658659682)
 BRANCH: UPI-11005_UTH_SBMD_NEW (Consumers)
 ![UPI-11005_UTH_SBMD_NEW_Consumers](https://github.com/asrakavi/File/assets/109721093/a8ab5fec-ea5a-4e36-8c7b-3fa3a6ca3e04)
-BRANCH: UPI-11005_UTH_SBMD_NEW
+BRANCH: UPI-11005_UTH_SBMD_NEW (Switch)
 ![UPI-11005_UTH_SBMD_NEW](https://github.com/asrakavi/File/assets/109721093/088e377e-713b-471a-afc1-7ae2202d496d)
 BRANCH: UPI-11006_SBMD_NOTIFICATION
 ![UPI-11006_SBMD_NOTIFICATION](https://github.com/asrakavi/File/assets/109721093/8d46b390-ee22-441f-8ece-a926585b1abc)
 BRANCH: UPI-11673_ES_changes_for_SBMD (jobs)
 ![UPI-11673_ES_changes_for_SBMD_jobs](https://github.com/asrakavi/File/assets/109721093/c8fda12d-abdb-4f91-b8fb-754266c772d7)
-BRANCH: UPI-11673_ES_changes_for_SBMD
+BRANCH: UPI-11673_ES_changes_for_SBMD (Consumers)
 ![UPI-11673_ES_changes_for_SBMD](https://github.com/asrakavi/File/assets/109721093/4a7ef53f-de9e-4512-b3ad-a45cc9795082)
-BRANCH: UPI-11673_mandate_narration_changes_SBMD
+BRANCH: UPI-11673_mandate_narration_changes_SBMD (Gateway)
 ![UPI-11673_mandate_narration_changes_SBMD](https://github.com/asrakavi/File/assets/109721093/2ba47e23-53d2-4df5-8365-0914149352d3)
 BRANCH: UPI-11727-TotalDebitedAmount_Field_Addition_for_SBMD (GATEWAY)
 ![UPI-11727-TotalDebitedAmount_Field_Addition_for_SBMD_GATEWAY](https://github.com/asrakavi/File/assets/109721093/f7e1aaf9-1b29-4e71-9ad3-00c4b6c0dcdb)
-BRANCH: UPI-11727-TotalDebitedAmount_Field_Addition_for_SBMD
+BRANCH: UPI-11727-TotalDebitedAmount_Field_Addition_for_SBMD (Switch)
 ![UPI-11727-TotalDebitedAmount_Field_Addition_for_SBMD](https://github.com/asrakavi/File/assets/109721093/1765cc15-55d4-4613-98cf-cf8d8d4c3f9c)
 BRANCH: UPI-11944_update_mandate_changes_for_SBMD
 ![UPI-11944_update_mandate_changes_for_SBMD](https://github.com/asrakavi/File/assets/109721093/27a4fdc3-0adb-421d-967b-df28178fa006)
