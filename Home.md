@@ -16,8 +16,8 @@ BRANCH: UPI-10335_online_intent_cc_changes
 ![UPI-10335_online_intent_cc_changes](https://github.com/asrakavi/File/assets/109721093/fb90fcd9-0c01-44a4-97c2-818e53d18807)
 BRANCH: UPI-11082_UPDATE_UTH_MANDATE_VIEW_API_FOR_CC
 ![UPI-11082_UPDATE_UTH_MANDATE_VIEW_API_FOR_CC](https://github.com/asrakavi/File/assets/109721093/26d2555d-d080-4434-8600-cbadbae2b651)
-BRANCH: UPI-11869_CS_CC
+BRANCH: UPI-11869_CS_CC (SWITCH)
 ![UPI-11869_CS_CC_Switch](https://github.com/asrakavi/File/assets/109721093/2668e992-d573-454e-ab05-83caa991cd8a)
-BRANCH: UPI-11869_CS_CC
+BRANCH: UPI-11869_CS_CC (GATEWAY)
 ![UPI-11869_CS_CC](https://github.com/asrakavi/File/assets/109721093/8aa3e782-7181-4dcb-adc4-7c2010388eaf)
 
